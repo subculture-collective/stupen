@@ -75,7 +75,7 @@ Brand master: `studio/brands/stupen`, built November 14, 2026, pending approval.
 - **Counted:** a step chosen in the demo.
 - **Out of:** landing page visits.
 - **Window:** 30 days after the site goes live.
-- **Measurement source:** unavailable. The site has no analytics, so record this as unmeasured unless the owner adds a privacy-respecting counter.
+- **Measurement source:** Rybbit (https://rybbit.subcult.tv, behind SUBCULT sign-in) records visits to the public site since December 2026. It does not cover the app at `/app`.
 
 **Baseline:** not yet measured.
 
