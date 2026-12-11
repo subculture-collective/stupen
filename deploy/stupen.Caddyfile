@@ -1,8 +1,11 @@
 # stupen.subcult.tv: the site from the stupen-site container, and the app at
 # /app through the SSH tunnel to the app's Unix socket on Kvant
-# (study-coach-edge-tunnel.service). The deploy replaces @EDGE_SECRET@ with the
-# app's EDGE_SECRET; keep the installed file root-owned, mode 640.
+# (study-coach-edge-tunnel.service). The deploy replaces the X-Edge-Secret
+# placeholder below with the app's EDGE_SECRET; keep the installed file
+# root-owned, mode 640. The rybbit_* snippets, defined in the main Caddyfile on
+# Almaz, add Rybbit analytics to the site's pages; the app is not tracked.
 http://stupen.subcult.tv {
+    import rybbit_tracker
     @app path /app /app/*
     handle @app {
         request_body {
@@ -14,6 +17,7 @@ http://stupen.subcult.tv {
         }
     }
     handle {
+        import rybbit_pages stupen-site:8080
         encode gzip zstd
         reverse_proxy stupen-site:8080
     }
