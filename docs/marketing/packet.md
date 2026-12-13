@@ -8,15 +8,15 @@ Stupen is a practice coach for people who want to get better at something themse
 
 ## Short descriptions
 
-- **One line:** A practice coach that gives you exactly as much help as you ask for.
-- **Profile bio (160):** Stupen plans your practice, builds exercises it has already solved, and helps only as much as you allow. By SUBCULT. Free with your own AI key.
-- **Directory description:** Stupen is a web practice coach for any subject and level. It writes a plan, builds hands-on lessons, and its coach stays under a help limit you set from 0 to 6. In development; runs on SUBCULT's homelab.
-- **Page title:** Stupen: exactly as much help as you ask for
-- **Meta description:** Stupen is a practice coach for any subject at any level. It plans what to practise, builds exercises it has already solved, and helps only as much as you allow, on a help limit from 0 to 6.
+- **One line:** A practice coach where you set how much help you get.
+- **Profile bio (160):** Stupen plans your practice, builds exercises it has already solved, and coaches up to a help limit you set. By SUBCULT. Free with your own AI key.
+- **Directory description:** Stupen is a web practice coach for any subject and level. It writes a plan, builds hands-on lessons, and its coach is told to stay under a help limit you set from 0 to 6. In development; runs on SUBCULT's homelab.
+- **Page title:** Stupen: you set how much help you get
+- **Meta description:** Stupen is a practice coach for any subject at any level. It plans what to practise, builds exercises it has already solved, and coaches you up to a help limit you set, from 0 to 6.
 
 ## One-page product brief
 
-**Headline:** Exactly as much help as you ask for.
+**Headline:** You set how much help you get.
 
 When you're learning with a chat assistant, it's easy to get the answer before you've had the chance to find it. The practice that would have made it stick never happens.
 
@@ -32,8 +32,8 @@ Stupen is open: sign in at https://stupen.subcult.tv/app/ and connect your own A
 
 The landing page in `site/index.html` follows this copy.
 
-- **Hero:** Exactly as much help as you ask for.
-- **Supporting copy:** Stupen is a practice coach for any subject at any level. It plans the steps, builds exercises it has already solved, and coaches you only as much as you allow, on a help limit from 0 to 6.
+- **Hero:** You set how much help you get.
+- **Supporting copy:** Stupen is a practice coach for any subject at any level. It plans the steps, builds exercises it has already solved, and coaches you up to a help limit you set, from 0 to 6.
 - **Primary button:** Try the help limit
 - **Section 1, the help limit demo:** pick a step and see the same stuck moment answered at that level. Labelled as a mock-up.
 - **Section 2, what it does:**
@@ -59,7 +59,7 @@ The landing page in `site/index.html` follows this copy.
 
 These posts introduce the name and the idea before a release. Pair each with the stair scene from `social/` in the pack, once the pack is approved.
 
-**Short social post:** Most chat assistants hand you the answer. Stupen asks how much help you want first, from 0 (questions only) to 6 (full solution), and stays under that. Free with your own AI key: https://stupen.subcult.tv/
+**Short social post:** Most chat assistants hand you the answer. Stupen asks how much help you want first, from 0 (questions only) to 6 (full solution), and is told to stay under that. Free with your own AI key: https://stupen.subcult.tv/
 
 **Demo thread:**
 
@@ -96,7 +96,7 @@ Do not use this before a release exists.
 | Opening | A failing check in the lesson | "Stuck. How much help do you want?" |
 | Action | Set the help limit to 0, ask; then to 3, ask; then to 6 | "0 asks questions. 3 names the problem. 6 solves it, and closes the attempt." |
 | Result | The coach replies, each labelled with its level | "Every reply says which level it used." |
-| Close | `video/end-card` from the pack | "Exactly as much help as you ask for. stupen.subcult.tv" |
+| Close | `video/end-card` from the pack | "You set how much help you get. stupen.subcult.tv" |
 
 **Required assets:** a 1920×1080 screen recording and three stills (levels 0, 3 and 6), plus the pack's title card, end card, lower third and captions. Record capture dates and the alt text for each still.
 

@@ -49,7 +49,7 @@ export function SignIn(props: { config: AuthConfig; onSignedIn: () => void }) {
           stupen
         </p>
         <h1>Sign in</h1>
-        <p className="muted">A practice coach that helps exactly as much as you ask. {props.config.signup ? "New here? Signing in creates your account." : "Sign-up is closed; existing accounts only."}</p>
+        <p className="muted">A practice coach where you set how much help you get. {props.config.signup ? "New here? Signing in creates your account." : "Sign-up is closed; existing accounts only."}</p>
         {sent ? (
           <div className="notice" role="status">
             <p>
