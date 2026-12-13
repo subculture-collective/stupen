@@ -677,6 +677,8 @@ try {
   await page.getByRole("region", { name: "Results panel", exact: true }).waitFor();
   await page.getByRole("tab", { name: /^Problems/ }).click();
   await page.getByRole("button", { name: "Restore split layout", exact: true }).click();
+  // The restore moves focus in the next frame; wait for it so the undo keys reach the editor.
+  await page.waitForFunction(() => document.activeElement?.matches(".appearance-menu > summary"));
   assert.equal(await page.getByRole("button", { name: "Expand results panel" }).isVisible(), true, "restore retains collapsed results even after changing result tabs");
   await page.locator(".cm-content").evaluate((e) => {
     const v = (e as any).cmTile.root.view;
