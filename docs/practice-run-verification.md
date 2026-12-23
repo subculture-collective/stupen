@@ -80,7 +80,7 @@ existing editor/layout/phone regressions.
 
 ## November 15, 2026 evidence and rollout boundary
 
-On Dozor, all six focused practice tests passed inside the disposable fixture,
+On the monitoring host, all six focused practice tests passed inside the disposable fixture,
 with no skips. The real child agent exercised `RUNNER_URL` over authenticated
 HTTP; this is transport and sandbox evidence on one host, not a test of the
 production runner VM. The editor browser check passed, including its practice
