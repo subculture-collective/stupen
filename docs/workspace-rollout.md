@@ -14,18 +14,18 @@ Before activation:
 2. Build `BASE_PATH=/app pnpm build`. Record the Git revision and hashes of
    source/build files. Retain the current app and agent releases and service
    configuration; take the existing Stupen backup without exposing its contents.
-3. Stage versioned releases on Kvant and in the runner VM. Reuse dependencies
+3. Stage versioned releases on the development host and in the runner VM. Reuse dependencies
    only when package and lockfile hashes match; otherwise install from the lock.
 4. Atomically switch `/opt/stupen/current` in the VM, restart only
    `stupen-agent.service`, and check authenticated status/capabilities. Leave the
-   QEMU VM and egress service running. Then switch Kvant's
+   QEMU VM and egress service running. Then switch the development host's
    `~/.local/share/stupen/current` and restart only `study-coach.service`.
 
 Run the authorized disposable learner smoke from the app release, using the
 existing private environment file:
 
 ```sh
-ROLLOUT_SMOKE=1 node --env-file=/home/onnwee/.config/study-coach/env scripts/verify-workspace-rollout.ts
+ROLLOUT_SMOKE=1 node --env-file="$HOME/.config/study-coach/env" scripts/verify-workspace-rollout.ts
 ```
 
 It creates a random non-admin account/session, sends authenticated requests
@@ -56,7 +56,7 @@ Old code can read the lesson/progress but does not expose the new history UI.
 
 Keep exact live revisions, previous symlink targets, runtime/config hashes,
 asset manifests, smoke results, limits and validated recovery commands in the
-private release receipt and canonical Machinum Kvant/Stupen notes. A pushed
+private release receipt and the private operations notes. A pushed
 release or UI fixture alone does not close the live rollout issue.
 
 ## November 16, 2026 UTC activation
@@ -84,7 +84,7 @@ its prior bytes retained. QEMU and egress PIDs stayed unchanged. Previous releas
 were syntax/path checked; an actual production rollback was not performed.
 Fresh email/GitHub/passkey credential exchange was not exercised.
 
-Private receipt on Kvant: `~/.local/state/stupen-workspace-20261115/`, including
+Private receipt on the development host: `~/.local/state/stupen-workspace-20261115/`, including
 before/deployment manifests, public asset hashes, account/provider/browser smoke
 logs and `rollback.sh`. The smoke tooling ran from its staged operations release;
 it was separate from the deployed app/runner runtime revision above.

@@ -25,7 +25,8 @@ the server to use it; without them, code runs on the server itself.
 On the host (Debian 13, KVM, `genisoimage`, `socat`):
 
 ```sh
-D=/mnt/fast1/stupen-runner K=~/.local/state/stupen-runner
+DATA_ROOT=/srv/data   # any directory with room for the 40G runner disk
+D=$DATA_ROOT/stupen-runner K=~/.local/state/stupen-runner
 mkdir -p $D $K && ssh-keygen -t ed25519 -N "" -f $K/id_ed25519
 deploy/runner-vm/build-seed.sh $K/id_ed25519.pub $D/seed.iso
 qemu-img convert -O qcow2 debian-13-generic-amd64.qcow2 $D/runner.qcow2 && qemu-img resize $D/runner.qcow2 40G
